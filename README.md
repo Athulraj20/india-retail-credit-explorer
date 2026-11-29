@@ -2,7 +2,6 @@
 
 A Power BI portfolio project exploring outstanding retail credit across Indian states and credit-card activity across bank issuers. The report uses public Reserve Bank of India data.
 
-![India Retail Credit overview design](previews/overview.png)
 
 ## Report pages
 
